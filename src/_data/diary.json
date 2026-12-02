@@ -3,6 +3,211 @@
   "summary": "My daily-ish diary studying abroad :D",
   "days": [
     {
+      "isoDate": "2026-12-02",
+      "date": "Dec 2 (Wed)",
+      "clusters": [
+        {
+          "messages": [
+            {
+              "id": "1577487450337706056",
+              "isoTime": "2026-12-02T00:51:56.460000+00:00",
+              "bst": "00:51 BST",
+              "hkt": "08:51 HKT",
+              "body": "oh i accidentally cut my lip while shaving my stache(? beard? idk)\nand i love hearing my neighbor flatmate praying so loud at 1251am",
+              "images": [],
+              "videos": [],
+              "reactions": [],
+              "comments": []
+            },
+            {
+              "id": "1577487464338165781",
+              "isoTime": "2026-12-02T00:51:59.798000+00:00",
+              "bst": "00:51 BST",
+              "hkt": "08:51 HKT",
+              "body": "its just lovely",
+              "images": [],
+              "videos": [],
+              "reactions": [],
+              "comments": []
+            }
+          ]
+        },
+        {
+          "messages": [
+            {
+              "id": "1577653422692368586",
+              "isoTime": "2026-12-02T11:51:27.353000+00:00",
+              "bst": "11:51 BST",
+              "hkt": "19:51 HKT",
+              "body": "pjsk is my new main",
+              "images": [],
+              "videos": [],
+              "reactions": [
+                {
+                  "label": ":Emoji_Shockleft:",
+                  "emoji": "Emoji_Shockleft",
+                  "image": "https://cdn.discordapp.com/emojis/1350093590377791498.webp?size=64&quality=lossless",
+                  "count": 1
+                }
+              ],
+              "comments": []
+            }
+          ]
+        },
+        {
+          "messages": [
+            {
+              "id": "1577653492246384833",
+              "isoTime": "2026-12-02T11:51:43.936000+00:00",
+              "bst": "11:51 BST",
+              "hkt": "19:51 HKT",
+              "body": "arcaea is not fun (sorz but i suck)",
+              "images": [],
+              "videos": [],
+              "reactions": [],
+              "comments": []
+            },
+            {
+              "id": "1577653608437129369",
+              "isoTime": "2026-12-02T11:52:11.638000+00:00",
+              "bst": "11:52 BST",
+              "hkt": "19:52 HKT",
+              "body": "anyway rainy day but still have to go out later\nthis week need to lock in studyin haskell\nso might get inactive a lot\nhope i dont die",
+              "images": [],
+              "videos": [],
+              "reactions": [],
+              "comments": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "isoDate": "2026-12-01",
+      "date": "Dec 1 (Tue)",
+      "clusters": [
+        {
+          "messages": [
+            {
+              "id": "1577115237084303471",
+              "isoTime": "2026-12-01T00:12:53.905000+00:00",
+              "bst": "00:12 BST",
+              "hkt": "08:12 HKT",
+              "body": "oh almost forgot again\nfood\nrandom bullshit go!",
+              "images": [
+                {
+                  "src": "https://media.youstube.xyz/diary/images/1577115236849160222-20261130_204242.jpg",
+                  "alt": "20261130_204242.jpg"
+                }
+              ],
+              "videos": [],
+              "reactions": [],
+              "comments": []
+            },
+            {
+              "id": "1577115456131563568",
+              "isoTime": "2026-12-01T00:13:46.130000+00:00",
+              "bst": "00:13 BST",
+              "hkt": "08:13 HKT",
+              "body": "and yes that is a singular broccolus",
+              "images": [],
+              "videos": [],
+              "reactions": [],
+              "comments": []
+            },
+            {
+              "id": "1577115668879511634",
+              "isoTime": "2026-12-01T00:14:36.853000+00:00",
+              "bst": "00:14 BST",
+              "hkt": "08:14 HKT",
+              "body": "very happy and content day 10/10 would replay again",
+              "images": [],
+              "videos": [],
+              "reactions": [],
+              "comments": []
+            }
+          ]
+        },
+        {
+          "messages": [
+            {
+              "id": "1577324567444332695",
+              "isoTime": "2026-12-01T14:04:42.152000+00:00",
+              "bst": "14:04 BST",
+              "hkt": "22:04 HKT",
+              "body": "great start to the day\nsomeone triggered the fire alarm before the quiz\n5/5 on the quiz (fin in 6min / 15mins)\ngot milk\ncooked some banger stuff\n(egg (flowing), egg with potato, chicken strips, peas, korean chilli noodle)",
+              "images": [
+                {
+                  "src": "https://media.youstube.xyz/diary/images/1577324567163044012-20261201_140347.jpg",
+                  "alt": "20261201_140347.jpg"
+                }
+              ],
+              "videos": [],
+              "reactions": [],
+              "comments": []
+            }
+          ]
+        },
+        {
+          "messages": [
+            {
+              "id": "1577459847165644913",
+              "isoTime": "2026-12-01T23:02:15.351000+00:00",
+              "bst": "23:02 BST",
+              "hkt": "07:02 HKT",
+              "body": "",
+              "images": [
+                {
+                  "src": "https://media.youstube.xyz/diary/images/1577459847002193920-IMG_2213.jpg",
+                  "alt": "IMG_2213.jpg"
+                }
+              ],
+              "videos": [],
+              "reactions": [],
+              "comments": []
+            },
+            {
+              "id": "1577459850151985313",
+              "isoTime": "2026-12-01T23:02:16.063000+00:00",
+              "bst": "23:02 BST",
+              "hkt": "07:02 HKT",
+              "body": "cute plushies :p",
+              "images": [],
+              "videos": [],
+              "reactions": [],
+              "comments": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "isoDate": "2026-11-30",
+      "date": "Nov 30 (Mon)",
+      "clusters": [
+        {
+          "messages": [
+            {
+              "id": "1576986247518355506",
+              "isoTime": "2026-11-30T15:40:20.396000+00:00",
+              "bst": "15:40 BST",
+              "hkt": "23:40 HKT",
+              "body": "almost forgot diary\nrevisioning",
+              "images": [
+                {
+                  "src": "https://media.youstube.xyz/diary/images/1576986247161847909-rn_image_picker_lib_temp_76412c3e-946b-4ec7-89fa-b80a9665aae7.jpg",
+                  "alt": "rn_image_picker_lib_temp_76412c3e-946b-4ec7-89fa-b80a9665aae7.jpg"
+                }
+              ],
+              "videos": [],
+              "reactions": [],
+              "comments": []
+            }
+          ]
+        }
+      ]
+    },
+    {
       "isoDate": "2026-11-29",
       "date": "Nov 29 (Sun)",
       "clusters": [
@@ -408,6 +613,26 @@
               "hkt": "03:09 HKT",
               "body": "day 60 (today)\ni legit woke up at 9am after playing 24h of LakeCTF (woke up at ~0600 but went to the room at 2200 to play it and left at 1800 ytd) with AFNOM and lemme js say\nbest ctf in 2026 (sorry l3ak ily <3) hands down\nlegit understand why ppl were so invested with ctf before the ai age\nand the vibe of having a bunch of ppl hanging out together banging their head at the chals is unmatched, especially difficult challs\nidk i js rlly like ctf\nuhm anywho i didnt do anything today but ill go cook later so maybe ill drop a photo\nAlso im secretly cooking something for flagaholic with another person to bring back  (did i mention im going back to hk? ), and i hope it turns out great and ppl would like it :D\nuhm anyway idk had a lot of fun this month, been stressful but have things to keep my leg moving, which im very grateful for :p\nhopefully i dont abandon this diary again for another month 😭 \nanywho have a nice day!",
               "images": [],
+              "videos": [],
+              "reactions": [],
+              "comments": []
+            }
+          ]
+        },
+        {
+          "messages": [
+            {
+              "id": "1576690418278465647",
+              "isoTime": "2026-11-29T20:04:49.209000+00:00",
+              "bst": "20:04 BST",
+              "hkt": "04:04 HKT",
+              "body": "",
+              "images": [
+                {
+                  "src": "https://media.youstube.xyz/diary/images/1576690417989324930-rn_image_picker_lib_temp_af9b4b64-788d-44a4-b066-ab2a86d7db41.jpg",
+                  "alt": "rn_image_picker_lib_temp_af9b4b64-788d-44a4-b066-ab2a86d7db41.jpg"
+                }
+              ],
               "videos": [],
               "reactions": [],
               "comments": []
